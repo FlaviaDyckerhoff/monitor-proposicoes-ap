@@ -3190,13 +3190,19 @@
     "111594",
     "111595",
     "111596",
-    "111597"
+    "111597",
+    "111611",
+    "111610",
+    "111609",
+    "111608",
+    "111607",
+    "111606"
   ],
-  "ultima_execucao": "2026-12-01T08:10:03.771Z",
+  "ultima_execucao": "2026-12-02T08:09:59.589Z",
   "ultimos_por_tipo_ano": {
     "Indicação|2026": 3553,
-    "Requerimento|2026": 2655,
-    "Projeto de Decreto Legislativo|2026": 525,
+    "Requerimento|2026": 2656,
+    "Projeto de Decreto Legislativo|2026": 530,
     "Projeto de Lei Ordinária|2026": 126,
     "Moção|2026": 420,
     "Veto|2026": 79,
