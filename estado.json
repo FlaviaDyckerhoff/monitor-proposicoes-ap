@@ -3196,12 +3196,17 @@
     "111609",
     "111608",
     "111607",
-    "111606"
+    "111606",
+    "111612",
+    "111613",
+    "111614",
+    "111615",
+    "111616"
   ],
-  "ultima_execucao": "2026-12-02T08:09:59.589Z",
+  "ultima_execucao": "2026-12-03T08:09:52.311Z",
   "ultimos_por_tipo_ano": {
-    "Indicação|2026": 3553,
-    "Requerimento|2026": 2656,
+    "Indicação|2026": 3557,
+    "Requerimento|2026": 2657,
     "Projeto de Decreto Legislativo|2026": 530,
     "Projeto de Lei Ordinária|2026": 126,
     "Moção|2026": 420,
