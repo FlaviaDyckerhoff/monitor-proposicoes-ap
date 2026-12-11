@@ -3343,16 +3343,17 @@
     "111732",
     "111733",
     "111734",
-    "111735"
+    "111735",
+    "111766"
   ],
-  "ultima_execucao": "2026-12-10T08:10:11.271Z",
+  "ultima_execucao": "2026-12-11T08:10:11.813Z",
   "ultimos_por_tipo_ano": {
     "Indicação|2026": 3623,
     "Requerimento|2026": 2717,
     "Projeto de Decreto Legislativo|2026": 530,
     "Projeto de Lei Ordinária|2026": 126,
     "Moção|2026": 421,
-    "Veto|2026": 79,
+    "Veto|2026": 85,
     "Projeto de Resolução|2026": 7,
     "Projeto de Lei Complementar|2026": 7,
     "PLOGEA|2026": 53,
