@@ -46,7 +46,7 @@ function limparHtml(texto) {
 }
 
 function escapeHtml(texto) {
-  return String(texto ?? '')
+  return require('./email_text_js').decodeHtmlText(String(texto ?? ''))
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
@@ -251,7 +251,7 @@ function anotarClientesCitados(proposicoes) {
 }
 
 function mlEscapeHtmlClienteDestaque(valor) {
-  return String(valor ?? '')
+  return require('./email_text_js').decodeHtmlText(String(valor ?? ''))
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
@@ -560,7 +560,7 @@ function radar03SemNovidadeUrl() {
 }
 
 function radar03Escape(valor) {
-  return String(valor ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  return require('./email_text_js').decodeHtmlText(String(valor ?? '')).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 }
 
 
