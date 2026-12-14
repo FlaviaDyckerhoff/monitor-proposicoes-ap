@@ -3344,12 +3344,19 @@
     "111733",
     "111734",
     "111735",
-    "111766"
+    "111766",
+    "111772",
+    "111771",
+    "111770",
+    "111769",
+    "111768",
+    "111767",
+    "111663"
   ],
-  "ultima_execucao": "2026-12-11T08:10:11.813Z",
+  "ultima_execucao": "2026-12-14T08:09:54.483Z",
   "ultimos_por_tipo_ano": {
-    "Indicação|2026": 3623,
-    "Requerimento|2026": 2717,
+    "Indicação|2026": 3627,
+    "Requerimento|2026": 2719,
     "Projeto de Decreto Legislativo|2026": 530,
     "Projeto de Lei Ordinária|2026": 126,
     "Moção|2026": 421,
