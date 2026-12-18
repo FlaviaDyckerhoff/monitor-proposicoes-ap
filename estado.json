@@ -3400,19 +3400,21 @@
     "111816",
     "111801",
     "111800",
-    "111799"
+    "111799",
+    "111825",
+    "111823"
   ],
-  "ultima_execucao": "2026-12-17T08:10:10.055Z",
+  "ultima_execucao": "2026-12-18T08:10:02.876Z",
   "ultimos_por_tipo_ano": {
     "Indicação|2026": 3654,
     "Requerimento|2026": 2730,
-    "Projeto de Decreto Legislativo|2026": 531,
+    "Projeto de Decreto Legislativo|2026": 532,
     "Projeto de Lei Ordinária|2026": 126,
     "Moção|2026": 423,
     "Veto|2026": 85,
     "Projeto de Resolução|2026": 7,
     "Projeto de Lei Complementar|2026": 7,
-    "PLOGEA|2026": 58,
+    "PLOGEA|2026": 61,
     "PLOAL|2026": 193,
     "Proposta de Emenda Constitucional|2026": 1
   }
