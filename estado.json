@@ -3540,9 +3540,11 @@
     "111959",
     "111958",
     "111956",
-    "111955"
+    "111955",
+    "111966",
+    "111965"
   ],
-  "ultima_execucao": "2026-12-23T08:10:18.324Z",
+  "ultima_execucao": "2026-12-24T08:09:55.218Z",
   "ultimos_por_tipo_ano": {
     "Indicação|2026": 3751,
     "Requerimento|2026": 2756,
@@ -3552,7 +3554,7 @@
     "Veto|2026": 93,
     "Projeto de Resolução|2026": 7,
     "Projeto de Lei Complementar|2026": 1,
-    "PLOGEA|2026": 67,
+    "PLOGEA|2026": 69,
     "PLOAL|2026": 196,
     "Proposta de Emenda Constitucional|2026": 2
   }
