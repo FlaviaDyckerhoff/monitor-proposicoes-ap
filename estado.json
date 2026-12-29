@@ -3542,12 +3542,26 @@
     "111956",
     "111955",
     "111966",
-    "111965"
+    "111965",
+    "111971",
+    "111972",
+    "111973",
+    "111974",
+    "111975",
+    "111976",
+    "111977",
+    "111978",
+    "111979",
+    "111980",
+    "111967",
+    "111968",
+    "111969",
+    "111970"
   ],
-  "ultima_execucao": "2026-12-28T08:09:56.756Z",
+  "ultima_execucao": "2026-12-29T08:09:57.511Z",
   "ultimos_por_tipo_ano": {
-    "Indicação|2026": 3751,
-    "Requerimento|2026": 2756,
+    "Indicação|2026": 3753,
+    "Requerimento|2026": 2758,
     "Projeto de Decreto Legislativo|2026": 534,
     "Projeto de Lei Ordinária|2026": 126,
     "Moção|2026": 423,
@@ -3555,7 +3569,7 @@
     "Projeto de Resolução|2026": 7,
     "Projeto de Lei Complementar|2026": 1,
     "PLOGEA|2026": 69,
-    "PLOAL|2026": 196,
+    "PLOAL|2026": 207,
     "Proposta de Emenda Constitucional|2026": 2
   }
 }
